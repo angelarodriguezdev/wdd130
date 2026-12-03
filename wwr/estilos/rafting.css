@@ -251,7 +251,7 @@ iframe {
 .contato input[type="text"], .contato input[type="email"], .contato textarea {
     width: 100%;
     padding: 8px;
-    border: 1px solid #ccc;
+    border: 1px solid var(--cor-destaque3);
     border-radius: 4px;
 }
 
