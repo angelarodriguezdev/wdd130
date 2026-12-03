@@ -5,6 +5,7 @@
     --cor-destaque2: #06465A;
     --cor-destaque3: #fff;
     --cor-destaque4: #08828B;
+    --cor-destaque5: #D3D3D3;
     --fonte-titulo: "Times New Roman", "Georgia", serif;
     --fonte-body: Arial, Helvetica, sans-serif;
 }
@@ -216,9 +217,6 @@ footer p {
 .info-empresa, section h1 {
     text-align: center;
     margin: 20px 0;
-    background-color: var(--cor-primaria);
-    color: var(--cor-destaque2);
-    padding: 8px;
 }
 
 .info-empresa p {
@@ -243,8 +241,8 @@ iframe {
 .contato form {
     display: flex;
     flex-direction: column;
-    background-color: var(--cor-secundaria);
-    color: var(--cor-destaque3);
+    background-color: var(--cor-primaria);
+    color: var(--cor-destaque2);
     padding: 20px;
     border-radius: 8px;
     gap: 10px;
@@ -266,9 +264,11 @@ iframe {
 
 .contato button[type="Submit"] {
     padding: 10px;
-    background-color: lightgrey;
+    background-color: var(--cor-destaque5);
+    color: var(--cor-destaque1);
     border: none;
     border-radius: 5px;
+    font-family: var(--fonte-titulo);
 }
 
 .equipe {
