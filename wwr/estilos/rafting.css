@@ -219,6 +219,10 @@ footer p {
     margin: 20px 0;
 }
 
+.info-empresa h1 {
+    font-family: var(--fonte-titulo);
+}
+
 .info-empresa p {
     margin: 4px 0;
     padding: 0;
